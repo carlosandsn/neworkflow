@@ -283,12 +283,22 @@ Decisao inicial recomendada:
 - Projetar para GLPI mantido atualmente. Se o usuario confirmar foco em GLPI 11, usar controllers para endpoints novos. Se houver necessidade de GLPI 10, manter telas principais em `front/`.
 - Tratar permissao, migracoes, gettext, changelog e testes como requisitos de primeira versao, nao como acabamento final.
 
-## 21. Decisoes pendentes
+## 21. Decisoes do projeto
 
-- Nome funcional e nome tecnico do plugin.
-- Versao alvo do GLPI: 10.x, 11.x ou ambos.
+Definidas em 2026-06-18:
+
+- Nome funcional: `New Workflow`.
+- Nome tecnico e diretorio: `neworkflow`.
+- Namespace base: `GlpiPlugin\Neworkflow`.
+- Versao inicial: `0.1.0`.
+- Versao alvo: GLPI `>= 11.0.0`.
+- Versao minima do PHP: `8.2`.
+- Licenca inicial: MIT.
+
+Ainda pendentes:
+
 - Tipo de distribuicao: privado, catalogo publico, Marketplace on-premise ou Marketplace Cloud.
-- Licenca.
+- URL do repositorio, homepage, suporte e metadados de publicacao.
 - Modelo de dados inicial e itemtypes envolvidos.
 - Nivel de integracao: menus, abas em objetos core, notificacoes, tarefas automaticas, API ou dashboard.
 

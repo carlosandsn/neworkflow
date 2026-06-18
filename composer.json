@@ -1,0 +1,23 @@
+{
+  "require": {
+    "php": ">=8.2"
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "GlpiPlugin\\Neworkflow\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "lint": [
+      "@php -l setup.php",
+      "@php -l hook.php"
+    ]
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "platform": {
+      "php": "8.2.99"
+    },
+    "sort-packages": true
+  }
+}

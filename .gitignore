@@ -1,0 +1,15 @@
+/composer.lock
+/dist/
+/node_modules/
+/var/
+/vendor/
+
+/.idea/
+/.vscode/
+
+.env
+.env.*
+!.env.example
+
+*.log
+*.min.*
